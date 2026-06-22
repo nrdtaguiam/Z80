@@ -1,0 +1,77 @@
+
+7. Printing statistics.
+
+=== alu_4bit ===
+
+   Number of wires:                153
+   Number of wire bits:            164
+   Number of public wires:           7
+   Number of public wire bits:      18
+   Number of ports:                  7
+   Number of port bits:             18
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                152
+     sky130_fd_sc_hd__and2_1        14
+     sky130_fd_sc_hd__inv_1         13
+     sky130_fd_sc_hd__nand2_1       49
+     sky130_fd_sc_hd__nor2_1        51
+     sky130_fd_sc_hd__or2_1          9
+     sky130_fd_sc_hd__xor2_1        16
+
+   Chip area for module '\alu_4bit': 326.500000
+     of which used for sequential elements: 0.000000 (0.00%)
+
+=== z80_core ===
+
+   Number of wires:               1414
+   Number of wire bits:           1715
+   Number of public wires:          65
+   Number of public wire bits:     366
+   Number of ports:                 32
+   Number of port bits:            178
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:               1666
+     alu_4bit                        1
+     sky130_fd_sc_hd__and2_1       125
+     sky130_fd_sc_hd__dfxtp_1      170
+     sky130_fd_sc_hd__inv_1         41
+     sky130_fd_sc_hd__nand2_1      782
+     sky130_fd_sc_hd__nor2_1       527
+     sky130_fd_sc_hd__or2_1         18
+     sky130_fd_sc_hd__xor2_1         2
+
+   Area for cell type \alu_4bit is unknown!
+
+   Chip area for module '\z80_core': 4383.500000
+     of which used for sequential elements: 1360.000000 (31.03%)
+
+=== design hierarchy ===
+
+   z80_core                          1
+     alu_4bit                        1
+
+   Number of wires:               1567
+   Number of wire bits:           1879
+   Number of public wires:          72
+   Number of public wire bits:     384
+   Number of ports:                 39
+   Number of port bits:            196
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:               1817
+     sky130_fd_sc_hd__and2_1       139
+     sky130_fd_sc_hd__dfxtp_1      170
+     sky130_fd_sc_hd__inv_1         54
+     sky130_fd_sc_hd__nand2_1      831
+     sky130_fd_sc_hd__nor2_1       578
+     sky130_fd_sc_hd__or2_1         27
+     sky130_fd_sc_hd__xor2_1        18
+
+   Chip area for top module '\z80_core': 4710.000000
+     of which used for sequential elements: 0.000000 (0.00%)
+
